@@ -1,1 +1,32 @@
 # Tmux
+
+## shortcuts
+
+The standard **prefix** is bound from ctrl+b to ctrl+a because
+1. it can be pressed easily by one hand,
+2. ctrl+a is already common among enthusiats on the internet. 
+
+* **ctrl a** tmux **__PREFIX__**
+* **__PREFIX__ w** list windows
+* **__PREFIX__ s** list all tmux sessions and theirs windows
+* **ctrl t** create new window
+* **shift left** switch to previous window (also **alt i**, handy for i3 users)
+* **shift right** switch to next window (also **alt u**, handy for i3 users)
+* **ctrl s** horizontal split
+* **ctrl d** vertical split
+* **alt left/down/right/up** move over tmux panes (for dummies, arrow keys ;-))
+* **ctrl h/j/k/l** move over tmux panes (and vim splits too)
+* **__PREFIX__ ctrl h/j/k/l** resize panes
+* **__PREFIX__ k** kill current tmux session with all its processes (also :qa in shell)
+* **__PREFIX__ space** switch panel configuration
+* **F2** go to vim edit mode
+* **__PREFIX__ p** paste yanked text (from vim edit mode)
+* **__PREFIX__ z** enlarge focused pane to the whole screen (or back)
+
+## custom local config
+
+If you wish to use your tmux config besides mine, create a file **~/.my.tmux.conf**, it will be sourced automatically if it exists.
+
+## Tmuxinator
+
+[Tmuxinator](https://github.com/tmuxinator/tmuxinator) is a handy tool for automating tmux sessions.
