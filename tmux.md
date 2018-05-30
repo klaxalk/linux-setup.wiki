@@ -27,6 +27,17 @@ The standard **prefix** is bound from ctrl+b to ctrl+a because
 
 If you wish to use your tmux config besides mine, create a file **~/.my.tmux.conf**, it will be sourced automatically if it exists.
 
+## tmux+vim common shortcuts
+
+Running Vim inside TMUX has some serious advantages.
+First, TMUX allows copying any text in the terminal using its vi-mode (see TMUX shortcuts bellow).
+With a simple hack, the copied text is inserted into the system clipboard.
+The same can be done with Vim, so basically, we have a clipboard shared between the system, Vim, and TMUX, which is accessible and fillable without using a **mouse**.
+
+Another notable feature is enabled by the plugin [christoomey/vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator).
+It allows to seamlessly navigate through TMUX and Vim splits (panes) with a single set of key bindings.
+In my setup, those are **crtl h/j/k/l** for left/down/right/up movement.
+
 ## Tmuxinator
 
 [Tmuxinator](https://github.com/tmuxinator/tmuxinator) is a handy tool for automating tmux sessions.
