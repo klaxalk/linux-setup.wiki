@@ -1,3 +1,4 @@
 # Profile manager - managing configuration profiles
 
-TODO, in the meantime, see description of my submodules [profile_manager](https://github.com/klaxalk/profile_manager) and [epigen](https://github.com/klaxalk/epigen).
+To allow seamless sharing of the setup between different machines and users, I developed [profile_manager](https://github.com/klaxalk/profile_manager) and [epigen](https://github.com/klaxalk/epigen).
+Please refere to the respective repository READMEs.
