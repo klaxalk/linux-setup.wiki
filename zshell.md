@@ -1,15 +1,11 @@
 # Zshell
 
-Zshell is installed by [athame](athame).
+Zshell is installed with [athame](athame).
 
 ## Sample .zshrc
 
 ```bash
-export ZSH=/home/klaxalk/.oh-my-zsh
 plugins=(git tmuxinator)
-
-source /opt/ros/kinetic/setup.zsh
-source ~/workspace/devel/setup.zsh
 
 # where should ctags look for sources to parse?
 # -R dir1 -R dir2 ...
@@ -28,9 +24,6 @@ export ROS_WORKSPACE="~/mrs_workspace ~/workspace"
 
 # want to run tmux automatically with new terminal?
 export RUN_TMUX=true
-
-# do you use i3?
-export USE_I3=true
 
 # want to use athame?
 export USE_ATHAME=true
