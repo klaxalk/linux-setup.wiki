@@ -26,9 +26,7 @@ export RUN_TMUX=true
 # want to use athame?
 export USE_ATHAME=true
 
-export PROFILES_ADDITIONS=""
-export PROFILES_DELETIONS=""
-export PROFILES_BOTH="TOMAS DELL COLORSCHEME_DARK"
+export PROFILES_BOTH="COLORSCHEME_DARK"
 
 # sourcing tomas's tmux preparation
 source ~/git/linux-setup/appconfig/bash/dotbashrc
