@@ -1,6 +1,6 @@
 # Tmux
 
-## shortcuts
+## bindings
 
 The standard **prefix** is bound from ctrl+b to ctrl+a because
 1. it can be pressed easily by one hand,
@@ -12,8 +12,8 @@ The standard **prefix** is bound from ctrl+b to ctrl+a because
 * **ctrl t** create new window
 * **shift left** switch to previous window (also **alt i**, handy for i3 users)
 * **shift right** switch to next window (also **alt u**, handy for i3 users)
-* **ctrl s** horizontal split
-* **ctrl d** vertical split
+* **ctrl 9** horizontal split
+* **ctrl 0** vertical split
 * **alt left/down/right/up** move over tmux panes (for dummies, arrow keys ;-))
 * **ctrl h/j/k/l** move over tmux panes (and vim splits too)
 * **__PREFIX__ ctrl h/j/k/l** resize panes
@@ -22,6 +22,8 @@ The standard **prefix** is bound from ctrl+b to ctrl+a because
 * **F2** go to vim edit mode
 * **__PREFIX__ p** paste yanked text (from vim edit mode)
 * **__PREFIX__ z** enlarge focused pane to the whole screen (or back)
+
+All (hopefully) of the default bindings still work, so please, check all bindings by **__PREFIX__ ?** or Google them.
 
 ## custom local config
 
