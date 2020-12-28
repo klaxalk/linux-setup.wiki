@@ -151,18 +151,6 @@ A snippet file for the currently opened document can be opened by **\<leader\>u*
 
 I have remapped the **leader** to a comma ",".
 
-### Using CTAGS
-
-Ctags is a useful way to maintain "hyperlinks" in your code.
-It later allows you to jump through "tags" (names in the code), e.g. function names.
-Variable **CTAGS_SOURCES_DIR** in your **.bashrc** specifies where should ctags look for your code.
-The database is built automatically when running vim, or manually by calling **:MakeTags** in vim.
-Further shortcuts can be used to navigate through your code:
-
-* **\<leader\>.** - dive into the tag
-* **\<leader\>/** - go back one tag
-* **\<leader\>;** - show list of files in which the tag is defined
-
 ### Macros
 
 If you, just like me, tend to record everything to @a, following feature might be useful.

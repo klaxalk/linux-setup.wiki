@@ -9,14 +9,15 @@ This is how the bottom of your `.bashrc` should look like.
 # path to the git root
 export GIT_PATH=~/git
 
-# want to run tmux automatically with new terminal?
+# run Tmux automatically in every normal terminal
 export RUN_TMUX=true
 
-# want to use athame?
+# use Athame in every normal terminal
 export USE_ATHAME=true
 
+# list (space-separated) of profile names for customizing configs
 export PROFILES="COLORSCHEME_DARK"
 
-# source Tomas's Linux Setup
+# sourcing Tomas's linux setup
 source ~/git/linux-setup/appconfig/bash/dotbashrc
 ```
