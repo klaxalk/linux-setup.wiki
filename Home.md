@@ -8,3 +8,4 @@ Welcome to the linux-setup wiki!
   * [ranger](ranger)
   * [zshell](zshell)
   * [bash](bash)
+  * [papis](papis)
